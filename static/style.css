@@ -1,0 +1,94 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f7ff;
+  color: #1f2a44;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  color: #526285;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 5px 15px rgba(43, 84, 152, 0.08);
+}
+
+.form-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 4px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #c7d4f2;
+  border-radius: 8px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+button {
+  background: #3563ea;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  background: #9db2f0;
+  cursor: not-allowed;
+}
+
+canvas {
+  width: 100%;
+  border: 1px solid #dce5ff;
+  border-radius: 8px;
+}
+
+#fieldImg {
+  width: 100%;
+  min-height: 240px;
+  object-fit: contain;
+  border: 1px solid #dce5ff;
+  border-radius: 8px;
+  background: #f7f9ff;
+}
+
+@media (max-width: 860px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
